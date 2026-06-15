@@ -14,3 +14,5 @@ sizes drive the most revenue.
 * Supermarket Type 1 is high revenue -generating outlet type whereas Supermarket Type 3 is the lowest.
 * Tier 3 outlet locations generate the maximum sales whereas Tier 1 locations generate the minimum.
 * 2018 is the peak year for sales based on the outlet establishment.
+
+![Dashboard Preview](Blinkit_dashboard.png)
